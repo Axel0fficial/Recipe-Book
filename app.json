@@ -1,5 +1,6 @@
 {
   "expo": {
+    "owner": "axel0fficial",
     "name": "Recipe Book",
     "slug": "recipe-book",
     "scheme": "recipebook",
@@ -11,7 +12,18 @@
       "package": "com.axelo.recipebook"
     },
     "plugins": [
-      ["expo-image-picker", { "photosPermission": "Select photos to add to your own recipe collection.", "microphonePermission": false }]
-    ]
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Select photos to add to your own recipe collection.",
+          "microphonePermission": false
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "df97a53d-eaf7-4b17-ac7a-9256299c7e7a"
+      }
+    }
   }
 }
