@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "Recipe Book",
+    "slug": "recipe-book",
+    "scheme": "recipebook",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "android": {
+      "package": "com.axelo.recipebook"
+    },
+    "plugins": [
+      ["expo-image-picker", { "photosPermission": "Select photos to add to your own recipe collection.", "microphonePermission": false }]
+    ]
+  }
+}
