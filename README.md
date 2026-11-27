@@ -29,6 +29,8 @@ Enter one ingredient per line. Amounts written at the start of a line (for examp
 
 - Create, edit, and delete recipes with ingredients, steps, notes, serving count, and optional dish photos.
 - Search recipe names, categories, ingredients, steps, and notes; filter the list by a built-in or custom category.
+- Open a recipe detail page from its card, adjust servings there, and start cooking or edit the recipe.
+- Switch between light and dark themes; the selected theme is saved on the device.
 - Select recipes and serving counts for a shopping list; matching ingredient names and units are grouped, with recipe sources shown on expand.
 - Follow a recipe one step at a time in cooking mode.
 - Convert common mass and volume units in the shopping tab.
