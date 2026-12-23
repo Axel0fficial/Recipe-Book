@@ -15,6 +15,9 @@ export type Recipe = {
   stepsText: string;
   notes: string;
   photos: string[];
+  isPublic: boolean;
+  publicId?: string;
+  downloadedFromServerId?: string;
   createdAt: string;
   updatedAt: string;
 };
@@ -30,7 +33,7 @@ export type ShoppingEntry = {
 
 export const emptyRecipe = (): Recipe => ({
   id: '', title: '', category: 'Other', servings: 4, ingredientsText: '', stepsText: '',
-  notes: '', photos: [], createdAt: '', updatedAt: ''
+  notes: '', photos: [], isPublic: false, createdAt: '', updatedAt: ''
 });
 
 export function splitLines(value: string): string[] {

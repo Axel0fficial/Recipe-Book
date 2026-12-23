@@ -8,3 +8,4 @@ ios/
 *.p12
 *.key
 *.mobileprovision
+/server/data/

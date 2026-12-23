@@ -18,7 +18,8 @@
           "photosPermission": "Select photos to add to your own recipe collection.",
           "microphonePermission": false
         }
-      ]
+      ],
+      "./plugins/withCleartextTraffic"
     ],
     "extra": {
       "eas": {
